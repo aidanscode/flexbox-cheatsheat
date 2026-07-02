@@ -12,7 +12,7 @@ export default function FlexExample(props: FlexExampleProps) {
   return (
     <div
       className={cn(
-        "gap-2 w-[80px] h-[80px] max-w-[80px] max-h-[80px] bg-gray-700",
+        "gap-2 w-[80px] h-[80px] max-w-[80px] max-h-[80px] bg-neutral-200 dark:bg-gray-700",
         props.parentClasses,
       )}
     >
